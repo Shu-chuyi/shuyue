@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "书阅"
+    },
+    {
+      "name": "permission_read_media_reason",
+      "value": "需要访问相册以选择头像图片"
+    }
+  ]
+}

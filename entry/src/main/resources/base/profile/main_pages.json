@@ -1,0 +1,13 @@
+{
+  "src": [
+    "pages/Splash",
+    "pages/Index",
+    "pages/Login",
+    "pages/Register",
+    "pages/BookDetail",
+    "pages/ChangePassword",
+    "pages/MyCollections",
+    "pages/BookReader",
+    "pages/EditProfile"
+  ]
+}

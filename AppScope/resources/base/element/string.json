@@ -1,0 +1,12 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "书阅"
+    },
+    {
+      "name": "permission_read_media_reason",
+      "value": "需要访问相册以选择头像图片"
+    }
+  ]
+}
